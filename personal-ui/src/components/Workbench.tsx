@@ -335,6 +335,7 @@ export default function Workbench() {
           {manualCopy && <Button variant="link" className="manual-link" render={<a href={directT3 ? handoff?.url : app.url} target="_blank" rel="noopener noreferrer" />}>{directT3 ? 'Send to T3 Chat manually' : `Open ${app.name} manually`}<ArrowUpRight aria-hidden="true" /></Button>}
         </div>
         <p className="storage-note">Your prompts are saved only in this browser. Clearing site data removes them. Pasted text isn't saved.</p>
+        <p className="storage-note star-note">Promptroom is free and open source. <a href="https://github.com/Today20092/ai-prompt-launcher" target="_blank" rel="noopener"><Star aria-hidden="true" />Star on GitHub</a></p>
         {savingStatus && <Alert className="my-3" variant="error"><AlertDescription>{savingStatus}</AlertDescription><AlertAction><Button variant="outline" onClick={() => persist(workspace)}>Retry saving</Button></AlertAction></Alert>}
       </section>
     </main>
